@@ -33,10 +33,11 @@
 
 [Feat]: 새로운 기능  
 [Bug]: 버그 수정  
-[Fix]: 버그 수정을 제외한 모든 수정  
+[Fix]: 버그 수정을 제외한 모든 코드 수정  
 [Depend]: 디펜던시 추가  
 [Test]: 테스트 코드 관련 커밋  
-[Doc]: swagger 문서, 주석, 리드미 작성  
+[Doc]: swagger 문서, 주석, 리드미 작성 
+[Setting]: 설정 추가 및 수정 
 
 # Git Strategy
 
